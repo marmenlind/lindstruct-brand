@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "type": "module",
   "license": "Apache-2.0",
-  "repository": "github:sojupie/lindstruct-brand",
+  "repository": "github:marmenlind/lindstruct-brand",
   "exports": {
     ".": "./theme.mjs",
     "./theme.json": "./theme.json",
