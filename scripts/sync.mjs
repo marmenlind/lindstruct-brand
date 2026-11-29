@@ -34,8 +34,9 @@ for (const [repository, files] of Object.entries(destinations)) {
     let svg=(await readFile(path.join(target,file),'utf8')).replaceAll('\r\n','\n');
     const variables=[...new Set(Object.values(artRoles))].map(role=>'--art-'+role+':'+light['md.sys.color.'+role]).join(';');
     svg=svg.replace(/#[\da-f]{3,8}\b/gi,color=>artRoles[color.toLowerCase()]?'var(--art-'+artRoles[color.toLowerCase()]+')':color);
+    svg=svg.replace(/\bdata-brand-art(?=[\s>])/, 'data-brand-art=""');
     if(svg.includes('data-brand-art')) svg=svg.replace(/style="--art-[^"]*"/,`style="${variables}"`);
-    else svg=svg.replace('<svg ',`<svg data-brand-art style="${variables}" `);
+    else svg=svg.replace('<svg ',`<svg data-brand-art="" style="${variables}" `);
     await writeFile(path.join(target,file),svg);
     hashes[file]=createHash('sha256').update(svg).digest('hex');
   }
