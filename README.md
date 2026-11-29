@@ -21,5 +21,6 @@ checksums. Commit changes here before syncing so consumers record that revision.
 `generated/color-theme.css` supplies Material custom properties. Import it after
 component styles and set `data-theme="light"` or `"dark"` and
 `data-contrast="default"`, `"medium"`, or `"high"` on the document element.
+Without `data-theme`, the stylesheet follows the system light/dark preference.
 `generated/color-theme.json` supplies the same values to token browsers and
 exporters. Captured Material 1P/3P data remains separate from this generated theme.
