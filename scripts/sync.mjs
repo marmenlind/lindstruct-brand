@@ -39,6 +39,10 @@ for (const [repository, files] of Object.entries(destinations)) {
     await writeFile(path.join(target,file),svg);
     hashes[file]=createHash('sha256').update(svg).digest('hex');
   }
-  await writeFile(path.join(target, provenance), JSON.stringify({ repository: 'https://github.com/sojupie/lindstruct-brand', revision, version: '0.1.0', files: hashes }, null, 2) + '\n');
+  const record = files => JSON.stringify({ repository: 'https://github.com/sojupie/lindstruct-brand', revision, version: '0.1.0', files }, null, 2) + '\n';
+  if(repository==='material-motion-lab') {
+    await writeFile(path.join(target,'internal/web/logo-source.json'),record(Object.fromEntries(Object.entries(hashes).filter(([file])=>file.startsWith('internal/web/')))));
+    await writeFile(path.join(target,provenance),record({'public/lindstruct-theme.css':hashes['public/lindstruct-theme.css']}));
+  } else await writeFile(path.join(target,provenance),record(hashes));
   console.log(`Synced ${repository}`);
 }
