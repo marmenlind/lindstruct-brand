@@ -1,0 +1,20 @@
+{
+  "name": "@lindstruct/brand",
+  "version": "0.1.0",
+  "type": "module",
+  "license": "Apache-2.0",
+  "repository": "github:sojupie/lindstruct-brand",
+  "exports": {
+    ".": "./theme.mjs",
+    "./theme.json": "./theme.json",
+    "./color-theme.css": "./generated/color-theme.css",
+    "./color-theme.json": "./generated/color-theme.json"
+  },
+  "files": ["theme.mjs", "theme.json", "generated", "LICENSE", "README.md"],
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check": "node scripts/build.mjs --check && node --test theme.test.mjs",
+    "sync": "node scripts/sync.mjs"
+  },
+  "dependencies": { "@material/material-color-utilities": "0.3.0" }
+}
