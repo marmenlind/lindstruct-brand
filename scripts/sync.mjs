@@ -6,6 +6,10 @@ import path from 'node:path';
 const root = fileURLToPath(new URL('../', import.meta.url));
 const parent = path.dirname(root.replace(/[\\/]$/, ''));
 const revision = execFileSync('git', ['rev-parse', 'HEAD'], { cwd: root, encoding: 'utf8' }).trim();
+const light = JSON.parse(await readFile(path.join(root,'generated/color-theme.json'),'utf8')).appearances.find(value=>value.id==='light-default').values;
+const artRoles = {
+ '#1d1b20':'on-surface','#e2e0f9':'secondary-container','#f5eff7':'surface-container-low','#49454e':'on-surface-variant','#e6e0e9':'surface-container','#79747e':'outline','#e0dcf5':'secondary-container','#faf6fc':'surface','#e2dff7':'secondary-container','#fefbff':'surface','#cac4d0':'outline-variant','#ece6f0':'surface-container','#938f99':'outline','#4f378b':'on-primary-container','#65558f':'primary','#ffffff':'on-primary','#f7f2fa':'surface-container-low','#fef7ff':'surface','#f3edf7':'surface-container','#fdf7ff':'surface','#986078':'tertiary','#ded8e1':'outline-variant','#f8cce0':'tertiary-container','#e7dafa':'primary-container','#4a4458':'on-primary-container','#7b5266':'tertiary',
+};
 const destinations = {
   tokens: { 'theme.json': 'forge/material/brand/theme.json', 'theme.mjs': 'forge/material/brand/theme.mjs', 'generated/color-theme.json': 'forge/material/brand/color-theme.json', 'generated/color-theme.css': 'forge/material/brand/color-theme.css' },
   'token-foundry': { 'generated/color-theme.css': 'brand/color-theme.css' },
@@ -25,6 +29,16 @@ for (const [repository, files] of Object.entries(destinations)) {
     hashes[destination] = createHash('sha256').update(bytes).digest('hex');
   }
   const provenance = repository === 'tokens' ? 'forge/material/brand/source.json' : repository === 'token-foundry' ? 'brand/source.json' : 'public/lindstruct-theme.source.json';
+  if(repository==='tokens') for(const name of ['tool-foundry','tool-motion','tool-carousel-lab']) {
+    const file='catalog/web/assets/images/'+name+'.svg';
+    let svg=(await readFile(path.join(target,file),'utf8')).replaceAll('\r\n','\n');
+    const variables=[...new Set(Object.values(artRoles))].map(role=>'--art-'+role+':'+light['md.sys.color.'+role]).join(';');
+    svg=svg.replace(/#[\da-f]{3,8}\b/gi,color=>artRoles[color.toLowerCase()]?'var(--art-'+artRoles[color.toLowerCase()]+')':color);
+    if(svg.includes('data-brand-art')) svg=svg.replace(/style="--art-[^"]*"/,`style="${variables}"`);
+    else svg=svg.replace('<svg ',`<svg data-brand-art style="${variables}" `);
+    await writeFile(path.join(target,file),svg);
+    hashes[file]=createHash('sha256').update(svg).digest('hex');
+  }
   await writeFile(path.join(target, provenance), JSON.stringify({ repository: 'https://github.com/sojupie/lindstruct-brand', revision, version: '0.1.0', files: hashes }, null, 2) + '\n');
   console.log(`Synced ${repository}`);
 }
