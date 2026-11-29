@@ -10,11 +10,22 @@
     "./color-theme.css": "./generated/color-theme.css",
     "./color-theme.json": "./generated/color-theme.json"
   },
-  "files": ["theme.mjs", "theme.json", "generated", "LICENSE", "README.md"],
+  "files": [
+    "theme.mjs",
+    "theme.json",
+    "generated",
+    "LICENSE",
+    "README.md"
+  ],
   "scripts": {
     "build": "node scripts/build.mjs",
     "check": "node scripts/build.mjs --check && node --test theme.test.mjs",
     "sync": "node scripts/sync.mjs"
   },
-  "dependencies": { "@material/material-color-utilities": "0.3.0" }
+  "dependencies": {
+    "@material/material-color-utilities": "0.3.0"
+  },
+  "devDependencies": {
+    "sharp": "0.35.5"
+  }
 }

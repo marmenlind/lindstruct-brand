@@ -11,9 +11,14 @@ const destinations = {
   'token-foundry': { 'generated/color-theme.css': 'brand/color-theme.css' },
   'material-motion-lab': { 'generated/color-theme.css': 'public/lindstruct-theme.css' },
 };
+const logos = {
+ tokens: [['catalog.svg','forge/site/logo.svg'],['catalog.png','forge/site/logo-250x250.png'],['catalog.webp','forge/site/logo-250x250.webp'],['catalog.png','catalog/web/assets/images/logo.png'],['catalog.png','catalog/web/assets/images/logo-250x250.png']],
+ 'token-foundry': [['foundry.svg','public/logo.svg'],['foundry.png','figma/assets/community/logo.png']],
+ 'material-motion-lab': [['motion-lab.svg','internal/web/logo.svg'],['motion-lab.png','internal/web/logo-250x250.png'],['motion-lab.webp','internal/web/logo-250x250.webp']],
+};
 for (const [repository, files] of Object.entries(destinations)) {
   const target = path.join(parent, repository), hashes = {};
-  for (const [source, destination] of Object.entries(files)) {
+  for (const [source, destination] of [...Object.entries(files), ...logos[repository].map(([source,destination])=>['generated/logos/'+source,destination])]) {
     const bytes = await readFile(path.join(root, source));
     await mkdir(path.dirname(path.join(target, destination)), { recursive: true });
     await writeFile(path.join(target, destination), bytes);

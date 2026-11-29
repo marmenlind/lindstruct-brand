@@ -1,0 +1,8 @@
+{
+  "primary": "md.sys.color.primary",
+  "paper": "md.sys.color.surface",
+  "connector": "md.sys.color.on-surface-variant",
+  "clay": "#995a47",
+  "ochre": "#a87c39",
+  "olive": "#567250"
+}
