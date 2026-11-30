@@ -4,6 +4,8 @@ import path from 'node:path';
 import sharp from 'sharp';
 import logoPalette from '../logo-palette.json' with {type:'json'};
 import { config, materialTheme } from '../theme.mjs';
+import { typography, typographyCSS, typographyScale } from '../typography.mjs';
+import { designSpaceSVG } from './design-space.mjs';
 const root = fileURLToPath(new URL('../', import.meta.url));
 const appearances = [];
 for (const theme of ['light', 'dark']) for (const contrast of ['default', 'medium', 'high']) {
@@ -22,10 +24,18 @@ for (const appearance of appearances) {
   css += `${selectors.join(',\n')} {\n  color-scheme: ${appearance.theme};\n${declarations(appearance)}\n}\n`;
 }
 const manifest = { id: config.id, version: config.version, generator: '@material/material-color-utilities@0.3.0', inputs: config, appearances };
-const outputs = { 'color-theme.css': css, 'color-theme.json': JSON.stringify(manifest, null, 2) + '\n' };
+const outputs = {
+  'color-theme.css': css,
+  'color-theme.json': JSON.stringify(manifest, null, 2) + '\n',
+  'typography.css': typographyCSS(),
+  'typography.json': JSON.stringify({ ...typography, scale: typographyScale() }, null, 2) + '\n',
+  'illustrations/design-space-light.svg': designSpaceSVG(materialTheme({ theme: 'light' }).roles),
+  'illustrations/design-space-dark.svg': designSpaceSVG(materialTheme({ theme: 'dark' }).roles),
+};
 await mkdir(path.join(root, 'generated'), { recursive: true });
 for (const [file, content] of Object.entries(outputs)) {
   const target = path.join(root, 'generated', file);
+  if (!process.argv.includes('--check')) await mkdir(path.dirname(target), { recursive: true });
   if (process.argv.includes('--check')) {
     if (await readFile(target, 'utf8') !== content) throw new Error(`Regenerate ${file} with npm run build`);
   } else await writeFile(target, content);

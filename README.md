@@ -1,6 +1,6 @@
 # Lindstruct brand
 
-Shared color theme for TokenCatalog, Foundry, and Motion Lab.
+Shared color theme, typography, and logos for Lindstruct products.
 
 `theme.json` defines the primary, secondary, and tertiary HCT palettes. Material
 Color Utilities 0.3.0 generates every semantic color role using Tonal Spot at
@@ -31,3 +31,24 @@ exporters. Captured Material 1P/3P data remains separate from this generated the
 Catalog, Foundry, and Motion Lab. Geometry lives in `source/logos/`. The frame,
 paper and connector use generated light roles; the clay, ochre and olive accents
 in `logo-palette.json` retain the reviewed Paper matched logo palette.
+
+## Typography
+
+`typography.json` defines the editorial scale and semantic usage roles, following
+Google Design's display, heading, card, and reading hierarchy. Generated CSS is
+opt in through `data-type` attributes; existing Forge controls and captured
+Material typography remain independent. The Lindstruct site consumes these
+outputs at build time from this checkout.
+
+See [the role table and reference measurements](docs/typography.md) for where to
+use each role and how the responsive sizes work. `fonts/` contains the production
+WOFF2 files and licenses. Full source fonts remain in `source/fonts/`.
+
+## Illustrations
+
+`generated/illustrations/design-space-{light,dark}.svg` is the Lindstruct site's
+local-maxima landscape. `scripts/design-space.mjs` generates the surface from
+two Gaussian peaks with the generated primary and tertiary color roles. The
+vector mesh stays sharp at any size; its geometry is shared by both appearances.
+This is a conceptual illustration, not measured product data. The normal build
+and freshness check include both assets.

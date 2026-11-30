@@ -1,0 +1,71 @@
+{
+  "id": "lindstruct-typography",
+  "version": "0.1.0",
+  "reference": {
+    "url": "https://design.google/",
+    "article": "https://design.google/library/google-sans-flex-font",
+    "inspected": "2026-11-29",
+    "fluidStart": 768,
+    "fluidEnd": 1920,
+    "expandedFrom": 1024
+  },
+  "fonts": {
+    "display": {
+      "family": "Roboto Flex",
+      "fallback": "Roboto, Arial, sans-serif",
+      "file": "RobotoFlex-latin.woff2",
+      "license": "RobotoFlex-OFL.txt",
+      "weight": [400, 800],
+      "width": [60, 151],
+      "customAxes": {"XTRA": [468, 603]}
+    },
+    "text": {
+      "family": "Roboto",
+      "fallback": "Arial, sans-serif",
+      "file": "Roboto-latin.woff2",
+      "license": "Roboto-OFL.txt",
+      "weight": [100, 900],
+      "width": [100, 100]
+    }
+  },
+  "defaults": {
+    "display": {"font": "display", "weight": 800, "width": 120, "tracking": 0, "lineHeight": 1.2, "grade": 0},
+    "text": {"font": "text", "weight": 400, "width": 100, "tracking": 0, "lineHeight": 1.5}
+  },
+  "scale": {
+    "display-large": {"base": "display", "size": [40, 96]},
+    "display": {"base": "display", "size": [36, 80], "lineHeight": 1.1},
+    "headline-large": {"base": "display", "size": [32, 60], "tracking": -0.5},
+    "headline-medium": {"base": "display", "size": [24, 48], "tracking": -0.5},
+    "headline-small": {"base": "display", "size": [20, 36], "tracking": -0.25},
+    "title": {"base": "display", "size": [18, 28], "lineHeight": 1.3},
+    "card-title": {"base": "text", "size": [24, 28], "lineHeight": 1.25, "tracking": -0.25},
+    "card-description": {"base": "text", "size": [14, 14]},
+    "title-small": {"base": "display", "size": [16, 20], "lineHeight": 1.4},
+    "lead": {"base": "text", "size": [16, 18], "lineHeight": 1.625},
+    "body": {"base": "text", "size": [16, 16]},
+    "article": {"base": "text", "size": [18, 18], "lineHeight": 1.625},
+    "caption": {"base": "text", "size": [14, 14], "tracking": 0.15},
+    "label": {"base": "text", "size": [14, 14], "weight": 500},
+    "label-strong": {"base": "text", "size": [16, 16], "weight": 600, "lineHeight": 1.3},
+    "brand": {"base": "display", "size": [24, 30], "weight": 650, "width": 100, "tracking": -0.5, "lineHeight": 1}
+  },
+  "treatments": {"wide": {"width": 151, "counterWidth": 603, "tracking": "0.16em"}},
+  "roles": {
+    "page-title": "display",
+    "feature-title": "display-large",
+    "section-heading": "headline-large",
+    "article-title": "headline-large",
+    "subsection-heading": "headline-small",
+    "project-title": "card-title",
+    "project-description": "card-description",
+    "compact-title": "title-small",
+    "intro": "lead",
+    "description": "body",
+    "prose": "article",
+    "metadata": "caption",
+    "navigation": "label",
+    "feature-label": "label-strong",
+    "wordmark": "brand"
+  }
+}

@@ -8,18 +8,26 @@
     ".": "./theme.mjs",
     "./theme.json": "./theme.json",
     "./color-theme.css": "./generated/color-theme.css",
-    "./color-theme.json": "./generated/color-theme.json"
+    "./color-theme.json": "./generated/color-theme.json",
+    "./typography": "./typography.mjs",
+    "./typography.json": "./typography.json",
+    "./typography.css": "./generated/typography.css",
+    "./fonts/*": "./fonts/*"
   },
   "files": [
     "theme.mjs",
     "theme.json",
+    "typography.mjs",
+    "typography.json",
+    "fonts",
+    "docs",
     "generated",
     "LICENSE",
     "README.md"
   ],
   "scripts": {
     "build": "node scripts/build.mjs",
-    "check": "node scripts/build.mjs --check && node --test theme.test.mjs",
+    "check": "node scripts/build.mjs --check && node --test theme.test.mjs typography.test.mjs",
     "sync": "node scripts/sync.mjs"
   },
   "dependencies": {

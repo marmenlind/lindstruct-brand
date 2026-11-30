@@ -1,0 +1,394 @@
+/* Generated from @lindstruct/brand typography.json. Opt in with data-type. */
+@font-face { font-family: 'Roboto Flex'; src: url('../fonts/RobotoFlex-latin.woff2') format('woff2'); font-style: normal; font-weight: 400 800; font-stretch: 60% 151%; font-display: swap; }
+@font-face { font-family: 'Roboto'; src: url('../fonts/Roboto-latin.woff2') format('woff2'); font-style: normal; font-weight: 100 900; font-stretch: 100%; font-display: swap; }
+:root {
+  --ls-type-display-large-family: 'Roboto Flex', Roboto, Arial, sans-serif;
+  --ls-type-display-large-size: 2.5rem;
+  --ls-type-display-large-weight: 800;
+  --ls-type-display-large-width: 120%;
+  --ls-type-display-large-line-height: 1.2;
+  --ls-type-display-large-tracking: 0rem;
+  --ls-type-display-large-axes: 'GRAD' 0;
+  --ls-type-display-family: 'Roboto Flex', Roboto, Arial, sans-serif;
+  --ls-type-display-size: 2.25rem;
+  --ls-type-display-weight: 800;
+  --ls-type-display-width: 120%;
+  --ls-type-display-line-height: 1.1;
+  --ls-type-display-tracking: 0rem;
+  --ls-type-display-axes: 'GRAD' 0;
+  --ls-type-headline-large-family: 'Roboto Flex', Roboto, Arial, sans-serif;
+  --ls-type-headline-large-size: 2rem;
+  --ls-type-headline-large-weight: 800;
+  --ls-type-headline-large-width: 120%;
+  --ls-type-headline-large-line-height: 1.2;
+  --ls-type-headline-large-tracking: -0.03125rem;
+  --ls-type-headline-large-axes: 'GRAD' 0;
+  --ls-type-headline-medium-family: 'Roboto Flex', Roboto, Arial, sans-serif;
+  --ls-type-headline-medium-size: 1.5rem;
+  --ls-type-headline-medium-weight: 800;
+  --ls-type-headline-medium-width: 120%;
+  --ls-type-headline-medium-line-height: 1.2;
+  --ls-type-headline-medium-tracking: -0.03125rem;
+  --ls-type-headline-medium-axes: 'GRAD' 0;
+  --ls-type-headline-small-family: 'Roboto Flex', Roboto, Arial, sans-serif;
+  --ls-type-headline-small-size: 1.25rem;
+  --ls-type-headline-small-weight: 800;
+  --ls-type-headline-small-width: 120%;
+  --ls-type-headline-small-line-height: 1.2;
+  --ls-type-headline-small-tracking: -0.015625rem;
+  --ls-type-headline-small-axes: 'GRAD' 0;
+  --ls-type-title-family: 'Roboto Flex', Roboto, Arial, sans-serif;
+  --ls-type-title-size: 1.125rem;
+  --ls-type-title-weight: 800;
+  --ls-type-title-width: 120%;
+  --ls-type-title-line-height: 1.3;
+  --ls-type-title-tracking: 0rem;
+  --ls-type-title-axes: 'GRAD' 0;
+  --ls-type-card-title-family: 'Roboto', Arial, sans-serif;
+  --ls-type-card-title-size: 1.5rem;
+  --ls-type-card-title-weight: 400;
+  --ls-type-card-title-width: 100%;
+  --ls-type-card-title-line-height: 1.25;
+  --ls-type-card-title-tracking: -0.015625rem;
+  --ls-type-card-title-axes: normal;
+  --ls-type-card-description-family: 'Roboto', Arial, sans-serif;
+  --ls-type-card-description-size: 0.875rem;
+  --ls-type-card-description-weight: 400;
+  --ls-type-card-description-width: 100%;
+  --ls-type-card-description-line-height: 1.5;
+  --ls-type-card-description-tracking: 0rem;
+  --ls-type-card-description-axes: normal;
+  --ls-type-title-small-family: 'Roboto Flex', Roboto, Arial, sans-serif;
+  --ls-type-title-small-size: 1rem;
+  --ls-type-title-small-weight: 800;
+  --ls-type-title-small-width: 120%;
+  --ls-type-title-small-line-height: 1.4;
+  --ls-type-title-small-tracking: 0rem;
+  --ls-type-title-small-axes: 'GRAD' 0;
+  --ls-type-lead-family: 'Roboto', Arial, sans-serif;
+  --ls-type-lead-size: 1rem;
+  --ls-type-lead-weight: 400;
+  --ls-type-lead-width: 100%;
+  --ls-type-lead-line-height: 1.625;
+  --ls-type-lead-tracking: 0rem;
+  --ls-type-lead-axes: normal;
+  --ls-type-body-family: 'Roboto', Arial, sans-serif;
+  --ls-type-body-size: 1rem;
+  --ls-type-body-weight: 400;
+  --ls-type-body-width: 100%;
+  --ls-type-body-line-height: 1.5;
+  --ls-type-body-tracking: 0rem;
+  --ls-type-body-axes: normal;
+  --ls-type-article-family: 'Roboto', Arial, sans-serif;
+  --ls-type-article-size: 1.125rem;
+  --ls-type-article-weight: 400;
+  --ls-type-article-width: 100%;
+  --ls-type-article-line-height: 1.625;
+  --ls-type-article-tracking: 0rem;
+  --ls-type-article-axes: normal;
+  --ls-type-caption-family: 'Roboto', Arial, sans-serif;
+  --ls-type-caption-size: 0.875rem;
+  --ls-type-caption-weight: 400;
+  --ls-type-caption-width: 100%;
+  --ls-type-caption-line-height: 1.5;
+  --ls-type-caption-tracking: 0.009375rem;
+  --ls-type-caption-axes: normal;
+  --ls-type-label-family: 'Roboto', Arial, sans-serif;
+  --ls-type-label-size: 0.875rem;
+  --ls-type-label-weight: 500;
+  --ls-type-label-width: 100%;
+  --ls-type-label-line-height: 1.5;
+  --ls-type-label-tracking: 0rem;
+  --ls-type-label-axes: normal;
+  --ls-type-label-strong-family: 'Roboto', Arial, sans-serif;
+  --ls-type-label-strong-size: 1rem;
+  --ls-type-label-strong-weight: 600;
+  --ls-type-label-strong-width: 100%;
+  --ls-type-label-strong-line-height: 1.3;
+  --ls-type-label-strong-tracking: 0rem;
+  --ls-type-label-strong-axes: normal;
+  --ls-type-brand-family: 'Roboto Flex', Roboto, Arial, sans-serif;
+  --ls-type-brand-size: 1.5rem;
+  --ls-type-brand-weight: 650;
+  --ls-type-brand-width: 100%;
+  --ls-type-brand-line-height: 1;
+  --ls-type-brand-tracking: -0.03125rem;
+  --ls-type-brand-axes: 'GRAD' 0;
+  --ls-type-page-title-family: var(--ls-type-display-family);
+  --ls-type-page-title-size: var(--ls-type-display-size);
+  --ls-type-page-title-weight: var(--ls-type-display-weight);
+  --ls-type-page-title-width: var(--ls-type-display-width);
+  --ls-type-page-title-line-height: var(--ls-type-display-line-height);
+  --ls-type-page-title-tracking: var(--ls-type-display-tracking);
+  --ls-type-page-title-axes: var(--ls-type-display-axes);
+  --ls-type-feature-title-family: var(--ls-type-display-large-family);
+  --ls-type-feature-title-size: var(--ls-type-display-large-size);
+  --ls-type-feature-title-weight: var(--ls-type-display-large-weight);
+  --ls-type-feature-title-width: var(--ls-type-display-large-width);
+  --ls-type-feature-title-line-height: var(--ls-type-display-large-line-height);
+  --ls-type-feature-title-tracking: var(--ls-type-display-large-tracking);
+  --ls-type-feature-title-axes: var(--ls-type-display-large-axes);
+  --ls-type-section-heading-family: var(--ls-type-headline-large-family);
+  --ls-type-section-heading-size: var(--ls-type-headline-large-size);
+  --ls-type-section-heading-weight: var(--ls-type-headline-large-weight);
+  --ls-type-section-heading-width: var(--ls-type-headline-large-width);
+  --ls-type-section-heading-line-height: var(--ls-type-headline-large-line-height);
+  --ls-type-section-heading-tracking: var(--ls-type-headline-large-tracking);
+  --ls-type-section-heading-axes: var(--ls-type-headline-large-axes);
+  --ls-type-article-title-family: var(--ls-type-headline-large-family);
+  --ls-type-article-title-size: var(--ls-type-headline-large-size);
+  --ls-type-article-title-weight: var(--ls-type-headline-large-weight);
+  --ls-type-article-title-width: var(--ls-type-headline-large-width);
+  --ls-type-article-title-line-height: var(--ls-type-headline-large-line-height);
+  --ls-type-article-title-tracking: var(--ls-type-headline-large-tracking);
+  --ls-type-article-title-axes: var(--ls-type-headline-large-axes);
+  --ls-type-subsection-heading-family: var(--ls-type-headline-small-family);
+  --ls-type-subsection-heading-size: var(--ls-type-headline-small-size);
+  --ls-type-subsection-heading-weight: var(--ls-type-headline-small-weight);
+  --ls-type-subsection-heading-width: var(--ls-type-headline-small-width);
+  --ls-type-subsection-heading-line-height: var(--ls-type-headline-small-line-height);
+  --ls-type-subsection-heading-tracking: var(--ls-type-headline-small-tracking);
+  --ls-type-subsection-heading-axes: var(--ls-type-headline-small-axes);
+  --ls-type-project-title-family: var(--ls-type-card-title-family);
+  --ls-type-project-title-size: var(--ls-type-card-title-size);
+  --ls-type-project-title-weight: var(--ls-type-card-title-weight);
+  --ls-type-project-title-width: var(--ls-type-card-title-width);
+  --ls-type-project-title-line-height: var(--ls-type-card-title-line-height);
+  --ls-type-project-title-tracking: var(--ls-type-card-title-tracking);
+  --ls-type-project-title-axes: var(--ls-type-card-title-axes);
+  --ls-type-project-description-family: var(--ls-type-card-description-family);
+  --ls-type-project-description-size: var(--ls-type-card-description-size);
+  --ls-type-project-description-weight: var(--ls-type-card-description-weight);
+  --ls-type-project-description-width: var(--ls-type-card-description-width);
+  --ls-type-project-description-line-height: var(--ls-type-card-description-line-height);
+  --ls-type-project-description-tracking: var(--ls-type-card-description-tracking);
+  --ls-type-project-description-axes: var(--ls-type-card-description-axes);
+  --ls-type-compact-title-family: var(--ls-type-title-small-family);
+  --ls-type-compact-title-size: var(--ls-type-title-small-size);
+  --ls-type-compact-title-weight: var(--ls-type-title-small-weight);
+  --ls-type-compact-title-width: var(--ls-type-title-small-width);
+  --ls-type-compact-title-line-height: var(--ls-type-title-small-line-height);
+  --ls-type-compact-title-tracking: var(--ls-type-title-small-tracking);
+  --ls-type-compact-title-axes: var(--ls-type-title-small-axes);
+  --ls-type-intro-family: var(--ls-type-lead-family);
+  --ls-type-intro-size: var(--ls-type-lead-size);
+  --ls-type-intro-weight: var(--ls-type-lead-weight);
+  --ls-type-intro-width: var(--ls-type-lead-width);
+  --ls-type-intro-line-height: var(--ls-type-lead-line-height);
+  --ls-type-intro-tracking: var(--ls-type-lead-tracking);
+  --ls-type-intro-axes: var(--ls-type-lead-axes);
+  --ls-type-description-family: var(--ls-type-body-family);
+  --ls-type-description-size: var(--ls-type-body-size);
+  --ls-type-description-weight: var(--ls-type-body-weight);
+  --ls-type-description-width: var(--ls-type-body-width);
+  --ls-type-description-line-height: var(--ls-type-body-line-height);
+  --ls-type-description-tracking: var(--ls-type-body-tracking);
+  --ls-type-description-axes: var(--ls-type-body-axes);
+  --ls-type-prose-family: var(--ls-type-article-family);
+  --ls-type-prose-size: var(--ls-type-article-size);
+  --ls-type-prose-weight: var(--ls-type-article-weight);
+  --ls-type-prose-width: var(--ls-type-article-width);
+  --ls-type-prose-line-height: var(--ls-type-article-line-height);
+  --ls-type-prose-tracking: var(--ls-type-article-tracking);
+  --ls-type-prose-axes: var(--ls-type-article-axes);
+  --ls-type-metadata-family: var(--ls-type-caption-family);
+  --ls-type-metadata-size: var(--ls-type-caption-size);
+  --ls-type-metadata-weight: var(--ls-type-caption-weight);
+  --ls-type-metadata-width: var(--ls-type-caption-width);
+  --ls-type-metadata-line-height: var(--ls-type-caption-line-height);
+  --ls-type-metadata-tracking: var(--ls-type-caption-tracking);
+  --ls-type-metadata-axes: var(--ls-type-caption-axes);
+  --ls-type-navigation-family: var(--ls-type-label-family);
+  --ls-type-navigation-size: var(--ls-type-label-size);
+  --ls-type-navigation-weight: var(--ls-type-label-weight);
+  --ls-type-navigation-width: var(--ls-type-label-width);
+  --ls-type-navigation-line-height: var(--ls-type-label-line-height);
+  --ls-type-navigation-tracking: var(--ls-type-label-tracking);
+  --ls-type-navigation-axes: var(--ls-type-label-axes);
+  --ls-type-feature-label-family: var(--ls-type-label-strong-family);
+  --ls-type-feature-label-size: var(--ls-type-label-strong-size);
+  --ls-type-feature-label-weight: var(--ls-type-label-strong-weight);
+  --ls-type-feature-label-width: var(--ls-type-label-strong-width);
+  --ls-type-feature-label-line-height: var(--ls-type-label-strong-line-height);
+  --ls-type-feature-label-tracking: var(--ls-type-label-strong-tracking);
+  --ls-type-feature-label-axes: var(--ls-type-label-strong-axes);
+  --ls-type-wordmark-family: var(--ls-type-brand-family);
+  --ls-type-wordmark-size: var(--ls-type-brand-size);
+  --ls-type-wordmark-weight: var(--ls-type-brand-weight);
+  --ls-type-wordmark-width: var(--ls-type-brand-width);
+  --ls-type-wordmark-line-height: var(--ls-type-brand-line-height);
+  --ls-type-wordmark-tracking: var(--ls-type-brand-tracking);
+  --ls-type-wordmark-axes: var(--ls-type-brand-axes);
+  --ls-type-treatment-wide-width: 151%;
+  --ls-type-treatment-wide-counter-width: 603;
+  --ls-type-treatment-wide-tracking: 0.16em;
+}
+@media (min-width: 64rem) {
+  :root {
+    --ls-type-display-large-size: clamp(2.5rem, calc(0.16666667rem + 4.86111111vw), 6rem);
+    --ls-type-display-size: clamp(2.25rem, calc(0.41666667rem + 3.81944444vw), 5rem);
+    --ls-type-headline-large-size: clamp(2rem, calc(0.83333333rem + 2.43055556vw), 3.75rem);
+    --ls-type-headline-medium-size: clamp(1.5rem, calc(0.5rem + 2.08333333vw), 3rem);
+    --ls-type-headline-small-size: clamp(1.25rem, calc(0.58333333rem + 1.38888889vw), 2.25rem);
+    --ls-type-title-size: clamp(1.125rem, calc(0.70833333rem + 0.86805556vw), 1.75rem);
+    --ls-type-card-title-size: clamp(1.5rem, calc(1.33333333rem + 0.34722222vw), 1.75rem);
+    --ls-type-title-small-size: clamp(1rem, calc(0.83333333rem + 0.34722222vw), 1.25rem);
+    --ls-type-lead-size: clamp(1rem, calc(0.91666667rem + 0.17361111vw), 1.125rem);
+    --ls-type-brand-size: clamp(1.5rem, calc(1.25rem + 0.52083333vw), 1.875rem);
+  }
+}
+[data-type="page-title"] {
+  font-family: var(--ls-type-page-title-family);
+  font-size: var(--ls-type-page-title-size);
+  font-weight: var(--ls-type-page-title-weight);
+  font-stretch: var(--ls-type-page-title-width);
+  line-height: var(--ls-type-page-title-line-height);
+  letter-spacing: var(--ls-type-page-title-tracking);
+  font-optical-sizing: auto;
+  font-variation-settings: var(--ls-type-page-title-axes);
+}
+[data-type="feature-title"] {
+  font-family: var(--ls-type-feature-title-family);
+  font-size: var(--ls-type-feature-title-size);
+  font-weight: var(--ls-type-feature-title-weight);
+  font-stretch: var(--ls-type-feature-title-width);
+  line-height: var(--ls-type-feature-title-line-height);
+  letter-spacing: var(--ls-type-feature-title-tracking);
+  font-optical-sizing: auto;
+  font-variation-settings: var(--ls-type-feature-title-axes);
+}
+[data-type="section-heading"] {
+  font-family: var(--ls-type-section-heading-family);
+  font-size: var(--ls-type-section-heading-size);
+  font-weight: var(--ls-type-section-heading-weight);
+  font-stretch: var(--ls-type-section-heading-width);
+  line-height: var(--ls-type-section-heading-line-height);
+  letter-spacing: var(--ls-type-section-heading-tracking);
+  font-optical-sizing: auto;
+  font-variation-settings: var(--ls-type-section-heading-axes);
+}
+[data-type="article-title"] {
+  font-family: var(--ls-type-article-title-family);
+  font-size: var(--ls-type-article-title-size);
+  font-weight: var(--ls-type-article-title-weight);
+  font-stretch: var(--ls-type-article-title-width);
+  line-height: var(--ls-type-article-title-line-height);
+  letter-spacing: var(--ls-type-article-title-tracking);
+  font-optical-sizing: auto;
+  font-variation-settings: var(--ls-type-article-title-axes);
+}
+[data-type="subsection-heading"] {
+  font-family: var(--ls-type-subsection-heading-family);
+  font-size: var(--ls-type-subsection-heading-size);
+  font-weight: var(--ls-type-subsection-heading-weight);
+  font-stretch: var(--ls-type-subsection-heading-width);
+  line-height: var(--ls-type-subsection-heading-line-height);
+  letter-spacing: var(--ls-type-subsection-heading-tracking);
+  font-optical-sizing: auto;
+  font-variation-settings: var(--ls-type-subsection-heading-axes);
+}
+[data-type="project-title"] {
+  font-family: var(--ls-type-project-title-family);
+  font-size: var(--ls-type-project-title-size);
+  font-weight: var(--ls-type-project-title-weight);
+  font-stretch: var(--ls-type-project-title-width);
+  line-height: var(--ls-type-project-title-line-height);
+  letter-spacing: var(--ls-type-project-title-tracking);
+  font-optical-sizing: auto;
+  font-variation-settings: var(--ls-type-project-title-axes);
+}
+[data-type="project-description"] {
+  font-family: var(--ls-type-project-description-family);
+  font-size: var(--ls-type-project-description-size);
+  font-weight: var(--ls-type-project-description-weight);
+  font-stretch: var(--ls-type-project-description-width);
+  line-height: var(--ls-type-project-description-line-height);
+  letter-spacing: var(--ls-type-project-description-tracking);
+  font-optical-sizing: auto;
+  font-variation-settings: var(--ls-type-project-description-axes);
+}
+[data-type="compact-title"] {
+  font-family: var(--ls-type-compact-title-family);
+  font-size: var(--ls-type-compact-title-size);
+  font-weight: var(--ls-type-compact-title-weight);
+  font-stretch: var(--ls-type-compact-title-width);
+  line-height: var(--ls-type-compact-title-line-height);
+  letter-spacing: var(--ls-type-compact-title-tracking);
+  font-optical-sizing: auto;
+  font-variation-settings: var(--ls-type-compact-title-axes);
+}
+[data-type="intro"] {
+  font-family: var(--ls-type-intro-family);
+  font-size: var(--ls-type-intro-size);
+  font-weight: var(--ls-type-intro-weight);
+  font-stretch: var(--ls-type-intro-width);
+  line-height: var(--ls-type-intro-line-height);
+  letter-spacing: var(--ls-type-intro-tracking);
+  font-optical-sizing: auto;
+  font-variation-settings: var(--ls-type-intro-axes);
+}
+[data-type="description"] {
+  font-family: var(--ls-type-description-family);
+  font-size: var(--ls-type-description-size);
+  font-weight: var(--ls-type-description-weight);
+  font-stretch: var(--ls-type-description-width);
+  line-height: var(--ls-type-description-line-height);
+  letter-spacing: var(--ls-type-description-tracking);
+  font-optical-sizing: auto;
+  font-variation-settings: var(--ls-type-description-axes);
+}
+[data-type="prose"] {
+  font-family: var(--ls-type-prose-family);
+  font-size: var(--ls-type-prose-size);
+  font-weight: var(--ls-type-prose-weight);
+  font-stretch: var(--ls-type-prose-width);
+  line-height: var(--ls-type-prose-line-height);
+  letter-spacing: var(--ls-type-prose-tracking);
+  font-optical-sizing: auto;
+  font-variation-settings: var(--ls-type-prose-axes);
+}
+[data-type="metadata"] {
+  font-family: var(--ls-type-metadata-family);
+  font-size: var(--ls-type-metadata-size);
+  font-weight: var(--ls-type-metadata-weight);
+  font-stretch: var(--ls-type-metadata-width);
+  line-height: var(--ls-type-metadata-line-height);
+  letter-spacing: var(--ls-type-metadata-tracking);
+  font-optical-sizing: auto;
+  font-variation-settings: var(--ls-type-metadata-axes);
+}
+[data-type="navigation"] {
+  font-family: var(--ls-type-navigation-family);
+  font-size: var(--ls-type-navigation-size);
+  font-weight: var(--ls-type-navigation-weight);
+  font-stretch: var(--ls-type-navigation-width);
+  line-height: var(--ls-type-navigation-line-height);
+  letter-spacing: var(--ls-type-navigation-tracking);
+  font-optical-sizing: auto;
+  font-variation-settings: var(--ls-type-navigation-axes);
+}
+[data-type="feature-label"] {
+  font-family: var(--ls-type-feature-label-family);
+  font-size: var(--ls-type-feature-label-size);
+  font-weight: var(--ls-type-feature-label-weight);
+  font-stretch: var(--ls-type-feature-label-width);
+  line-height: var(--ls-type-feature-label-line-height);
+  letter-spacing: var(--ls-type-feature-label-tracking);
+  font-optical-sizing: auto;
+  font-variation-settings: var(--ls-type-feature-label-axes);
+}
+[data-type="wordmark"] {
+  font-family: var(--ls-type-wordmark-family);
+  font-size: var(--ls-type-wordmark-size);
+  font-weight: var(--ls-type-wordmark-weight);
+  font-stretch: var(--ls-type-wordmark-width);
+  line-height: var(--ls-type-wordmark-line-height);
+  letter-spacing: var(--ls-type-wordmark-tracking);
+  font-optical-sizing: auto;
+  font-variation-settings: var(--ls-type-wordmark-axes);
+}
+[data-type-treatment="wide"] {
+  font-stretch: var(--ls-type-treatment-wide-width);
+  font-variation-settings: 'GRAD' 0, 'XTRA' var(--ls-type-treatment-wide-counter-width);
+  letter-spacing: var(--ls-type-treatment-wide-tracking);
+}
